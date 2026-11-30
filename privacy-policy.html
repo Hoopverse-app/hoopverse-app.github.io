@@ -22,7 +22,7 @@
 <body>
 <main>
 <h1>HoopVerse Privacy Policy</h1>
-<p>Effective 29 November 2026</p>
+<p>Effective 30 November 2026</p>
 <p>HoopVerse is a basketball training app. This policy explains what information the app uses, where it is kept, and the choices you have. In short: if you don&#x27;t make an account, everything you put into HoopVerse stays on your phone. An account is optional. If you make one, we keep a backup of your training and the little that friends and leagues need, and nothing more. There is no advertising and no tracking.</p>
 <h2>What stays on your phone</h2>
 <p>Without an account, HoopVerse keeps the following only on your device. It is not sent to us or to anyone else.</p>
@@ -30,7 +30,7 @@
 <li>Your training profile: the first name and profile photo you choose to add (both optional), your level, goals, sessions per week and weekly availability.</li>
 <li>Your training plan, completed sessions, workout history, custom workouts, shooting makes and attempts, sets, reps and weights, trophies and XP.</li>
 <li>Your settings, such as sound, reminders and Apple Health.</li>
-<li>Shot Lab scores.</li>
+<li>Shot Lab scores and measurements, and whether you said each shot went in.</li>
 </ul>
 <p>Some of this is never sent anywhere, even with an account: your settings, your training plan (it is rebuilt from your profile), Shot Lab scores, and anything read from Apple Health.</p>
 <h2>Accounts (optional)</h2>
@@ -70,8 +70,12 @@
 <h2>Profile photo</h2>
 <p>If you add a profile photo, you choose it from your photo library or take it with the camera. HoopVerse keeps a small copy on your phone to show on your profile and player card. If you have an account, it is also part of your private backup. It is never shown to other players. You can change or remove it at any time from Profile. HoopVerse only sees the one photo you pick, not the rest of your library.</p>
 <h2>Camera (Shot Lab)</h2>
-<p>Shot Lab uses your camera to rate your free-throw form. The camera image is analysed on your phone by Google&#x27;s ML Kit pose detection. Camera images, video and the body positions worked out from them are not recorded, saved or sent anywhere. Only the resulting scores are kept, on your phone.</p>
-<p>ML Kit may send Google limited technical diagnostics, such as your device model, operating system version, app information, and performance and error data. Google states this data is encrypted in transit and is not shared with third parties. It does not include camera images. You can avoid this entirely by not using Shot Lab.</p>
+<p>Shot Lab uses your camera to rate your free-throw form. Everything is analysed on your phone by Apple&#x27;s Vision framework, part of iOS. Nothing from the camera is sent anywhere.</p>
+<ul>
+<li>While you line up, camera frames are checked to help you stand in the right place, then discarded.</li>
+<li>When you record a session, the clip is saved on your phone only while it is analysed, and deleted as soon as that is done. If the app is closed before then, it is deleted the next time you open Shot Lab.</li>
+<li>What is kept, on your phone only, is each shot&#x27;s scores and measurements (angles, timing and so on) and, if you choose to say, whether it went in. These are never included in your backup.</li>
+</ul>
 <h2>Apple Health</h2>
 <p>If you turn on Apple Health in HoopVerse, the app saves your completed workouts to Health and reads your heart rate and active energy for the time of each workout, so it can show them in your workout summary and history. You choose what to allow in the iOS permission screen and can change it at any time in Settings, Privacy &amp; Security, Health, HoopVerse.</p>
 <p>Health information read by HoopVerse is stored only on your phone. It is never uploaded, never sold, never used for advertising or marketing, and never shared with anyone, even if you have an account.</p>
