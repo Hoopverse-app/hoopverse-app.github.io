@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HoopVerse: join the iPhone beta</title>
+<meta name="description" content="HoopVerse builds a basketball training plan around your week. Try the free iPhone beta through Apple's TestFlight.">
+<meta property="og:title" content="HoopVerse: join the iPhone beta">
+<meta property="og:description" content="A basketball training plan built around your week. Free beta on iPhone, through Apple's TestFlight.">
+<meta property="og:image" content="https://hoopverse-app.github.io/img/icon.png">
+<meta property="og:url" content="https://hoopverse-app.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/img/icon-64.png">
+<link rel="apple-touch-icon" href="/img/icon.png">
+<style>
+  :root { --bg:#0B0B0D; --card:#17171B; --line:#26262C; --text:#F4F4F6; --muted:#A1A1AA; --accent:#FF6A1A; }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font: 17px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 20px 56px; }
+  a { color:var(--accent); }
+  .brand { display:flex; align-items:center; gap:12px; color:var(--accent);
+           font-weight:800; letter-spacing:4px; font-size:14px; }
+  .brand img { width:44px; height:44px; border-radius:11px; }
+  h1 { font-size:clamp(32px, 7vw, 46px); line-height:1.08; margin:22px 0 14px; letter-spacing:-0.5px; }
+  h2 { font-size:22px; margin:0 0 14px; }
+  p { color:var(--muted); margin:0 0 14px; }
+  .lead { font-size:19px; max-width:560px; }
+  section { margin-top:44px; }
+
+  .join { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:22px; margin-top:26px; }
+  .button { display:block; text-align:center; background:var(--accent); color:#111; font-weight:700;
+            text-decoration:none; padding:15px 18px; border-radius:14px; font-size:18px; }
+  .button:focus-visible { outline:3px solid var(--text); outline-offset:3px; }
+  .url { display:block; margin:12px 0 0; font: 14px/1.4 ui-monospace, SFMono-Regular, Menlo, monospace;
+         color:var(--text); word-break:break-all; text-align:center; }
+  .safe { display:flex; gap:12px; margin-top:18px; padding-top:18px; border-top:1px solid var(--line); }
+  .safe svg { flex:none; margin-top:3px; }
+  .safe p { margin:0; font-size:15px; }
+  .safe strong { color:var(--text); }
+
+  .shots { display:flex; gap:14px; overflow-x:auto; scroll-snap-type:x mandatory;
+           padding:4px 2px 14px; margin:0 -20px; padding-left:20px; padding-right:20px; }
+  .shots figure { flex:none; width:210px; margin:0; scroll-snap-align:start; }
+  .shots img { width:100%; height:auto; display:block; border-radius:26px; border:1px solid var(--line); background:var(--card); }
+  .shots figcaption { color:var(--muted); font-size:14px; margin-top:8px; text-align:center; }
+
+  .features { list-style:none; padding:0; margin:0; display:grid; gap:12px; }
+  @media (min-width:640px) { .features { grid-template-columns:1fr 1fr; } }
+  .features li { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:16px; }
+  .features b { display:block; margin-bottom:4px; }
+  .features span { color:var(--muted); font-size:15px; }
+
+  ol.steps { padding-left:22px; margin:0; color:var(--muted); }
+  ol.steps li { margin-bottom:10px; }
+  ol.steps b { color:var(--text); }
+
+  .trophy { display:flex; gap:16px; align-items:center; background:linear-gradient(135deg, #2A1A0F, var(--card));
+            border:1px solid #4A2A14; border-radius:18px; padding:18px; }
+  .trophy svg { flex:none; }
+  .trophy p { margin:0; }
+  .trophy b { color:var(--text); }
+
+  footer { margin-top:52px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+  footer p { margin:0 0 8px; font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="brand"><img src="/img/icon.png" alt="" width="44" height="44">HOOPVERSE</div>
+
+  <h1>A basketball training plan built around your week.</h1>
+  <p class="lead">Tell HoopVerse when you can train, whether you have a court or a partner, and what you want to get better at. It plans your sessions and coaches you through every drill.</p>
+
+  <div class="join" id="join">
+    <a class="button" href="https://testflight.apple.com/join/8tAVK5jy">Join the free iPhone beta</a>
+    <span class="url">https://testflight.apple.com/join/8tAVK5jy</span>
+    <div class="safe">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FF6A1A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+      <p><strong>This link goes to Apple, at testflight.apple.com.</strong> TestFlight is Apple's own app for trying apps before they're released. It's free, needs no card, and you can stop testing and delete the app at any time.</p>
+    </div>
+  </div>
+
+  <section aria-label="Screenshots">
+    <div class="shots">
+      <figure><img src="/img/today.jpg" alt="The Today screen, showing this week's sessions, your level and your player ratings" width="420" height="913" loading="lazy"><figcaption>Your week, planned</figcaption></figure>
+      <figure><img src="/img/workout.jpg" alt="A timed workout with an animated guide for the current drill" width="420" height="913" loading="lazy"><figcaption>Timed workouts</figcaption></figure>
+      <figure><img src="/img/trophies.jpg" alt="Profile with trophies and shooting stats" width="420" height="913" loading="lazy"><figcaption>Trophies and stats</figcaption></figure>
+      <figure><img src="/img/friends.jpg" alt="Friends and a weekly league table" width="420" height="913" loading="lazy"><figcaption>Friends and leagues</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>What you get</h2>
+    <ul class="features">
+      <li><b>A plan that fits your life</b><span>Sessions sized to the time you have each day, with or without a court or a partner.</span></li>
+      <li><b>Coached drills</b><span>Every session runs as a timed workout with an animated guide for each drill.</span></li>
+      <li><b>Track your progress</b><span>Log your shooting, keep your streak going and see your whole season in your history.</span></li>
+      <li><b>Train with friends</b><span>Add friends, join a weekly league and see who put in the most work.</span></li>
+      <li><b>Shot Lab</b><span>Rates your free-throw form with your camera. The video never leaves your phone.</span></li>
+      <li><b>No ads, no tracking</b><span>An account is optional. Without one, everything stays on your phone.</span></li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>How to join</h2>
+    <ol class="steps">
+      <li><b>Tap "Join the free iPhone beta"</b> above, on your iPhone.</li>
+      <li><b>Install TestFlight</b> from the App Store if Apple asks you to. It's made by Apple.</li>
+      <li><b>Tap Accept, then Install.</b> HoopVerse appears on your home screen like any other app.</li>
+    </ol>
+    <p style="margin-top:14px">You need an iPhone on iOS 16.2 or later. To send feedback, take a screenshot in the app, or open TestFlight and tap Send Beta Feedback.</p>
+  </section>
+
+  <section>
+    <div class="trophy">
+      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#FF6A1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.9-1.5 8.1 5-3 5 3-1.5-8.1"/></svg>
+      <p><b>Earn the Founding Player trophy.</b> It's only given to players who train with HoopVerse during the beta and help shape it.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Who's behind it</h2>
+    <p>HoopVerse is made by Ayman Strauch, an independent developer in the UK. It's a small project, so every bit of feedback gets read.</p>
+    <p>Questions or problems? Email <a href="mailto:software@aymanstrauch.co.uk">software@aymanstrauch.co.uk</a>.</p>
+  </section>
+
+  <footer>
+    <p><a href="/support.html">Support</a> &middot; <a href="/privacy-policy.html">Privacy policy</a></p>
+    <p>iPhone is a trademark of Apple Inc. TestFlight is a service of Apple.</p>
+  </footer>
+</main>
+</body>
+</html>
