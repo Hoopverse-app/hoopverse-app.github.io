@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6836894275">
 <title>HoopVerse: basketball training that fits your week</title>
 <meta name="description" content="HoopVerse builds a basketball training plan around your week, coaches you through every drill and rates your shooting form. Free on iPhone, with no ads.">
 <meta property="og:title" content="HoopVerse: basketball training that fits your week">
@@ -33,8 +34,8 @@
   .lead { font-size:19px; max-width:580px; }
   section { margin-top:44px; }
 
-  /* Before launch the page says "coming soon"; on launch day, change
-     data-state on <body> to "live". */
+  /* Before launch the page offers the pre-order; it switches itself to
+     "live" at the App Store release time (script at the bottom). */
   body[data-state="soon"] .when-live, body[data-state="live"] .when-soon { display:none; }
 
   .get { background:var(--card); border:1px solid var(--line); border-radius:22px; padding:22px; margin-top:26px; }
@@ -74,16 +75,16 @@
   <p class="lead">Tell HoopVerse when you can train, whether you'll have a court or a partner, and what you want to get better at. It builds your plan, coaches you through every drill and rates your shooting form.</p>
 
   <div class="get when-soon">
-    <p class="date">Coming to the App Store in January</p>
-    <p>Free on iPhone, with no ads.</p>
-    <a class="button" href="https://testflight.apple.com/join/8tAVK5jy">Try it now in the free beta</a>
-    <p class="small"><strong>This link goes to Apple, at testflight.apple.com.</strong> TestFlight is Apple's own app for trying apps before they're released. It's free and needs no card.</p>
+    <p class="date">On the App Store on 4 January</p>
+    <p>Free on iPhone, with no ads. Pre-order now and it downloads to your iPhone the day it's out.</p>
+    <a class="button" href="https://apps.apple.com/app/id6836894275">Pre-order free on the App Store</a>
+    <p class="small">Can't wait? <a href="https://testflight.apple.com/join/8tAVK5jy">Try it now in the free beta</a>. <strong>That link goes to Apple, at testflight.apple.com.</strong> TestFlight is Apple's own app for trying apps before they're released. It's free and needs no card.</p>
   </div>
 
   <div class="get when-live">
     <p class="date">Free on the App Store</p>
     <p>For iPhone, with no ads.</p>
-    <a class="button" href="https://apps.apple.com/app/idAPP_ID">Download on the App Store</a>
+    <a class="button" href="https://apps.apple.com/app/id6836894275">Download on the App Store</a>
     <p class="small">Want to try new features early? <a href="https://testflight.apple.com/join/8tAVK5jy">Join the beta on TestFlight</a>.</p>
   </div>
 
@@ -129,6 +130,11 @@
   </footer>
 </main>
 <script>
+  // The App Store release: Apple lists it as 4 January 2027, 08:00 UTC.
+  // If the release date moves in App Store Connect, change it here too.
+  if (Date.now() >= Date.UTC(2027, 0, 4, 8)) {
+    document.body.setAttribute('data-state', 'live');
+  }
   // The Founding Player offer ends on 4 January 2027 (UK time).
   if (Date.now() >= Date.UTC(2027, 0, 4)) {
     var f = document.getElementById('founding');
